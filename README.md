@@ -1,4 +1,4 @@
-"""<!-- Banner Animado Estilo Terminal -->
+<!-- Banner Animado Estilo Terminal -->
 <div align="center">
   <img src="https://demolab.com" alt="Banner Animado" />
 </div>
