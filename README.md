@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/marcelocastroo" target="_blank">
+  <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
-  <a href="https://tryhackme.com/p/leuzitugigu?utm_campaign=social_share&utm_medium=social&utm_content=profile&utm_source=copy&cardVersion=dd703d55e329&share_date=2026-12-09&sharerId=6a9cb94a71056d9604570572" target="_blank">
+  <a href="https://tryhackme.com" target="_blank">
     <img src="https://shields.io" alt="TryHackMe" />
   </a>
-  <a href="https://blueteamlabs.online/public/user/30f14ac4388c5f631ebffa" target="_blank">
+  <a href="https://blueteamlabs.online" target="_blank">
     <img src="https://shields.io" alt="BlueTeamLabs" />
   </a>
-  <a href="marcelospcastro@outlook.com">
+  <a href="mailto:marcelospcastro@outlook.com">
     <img src="https://shields.io" alt="Email" />
   </a>
 </p>
@@ -43,9 +43,7 @@ proximo_objetivo: "Certificação Microsoft Security (SC-900)"
 
 ---
 
-### 🏅 Certificações Verificadas & ### 🏅 Certificações Verificadas & Credenciais *(Clique para validar)*
-
-
+### 🏅 Certificações Verificadas & Credenciais *(Clique para validar)*
 
 <p>
   <a href="https://credly.com" target="_blank">
@@ -71,16 +69,16 @@ proximo_objetivo: "Certificação Microsoft Security (SC-900)"
 ### ☁️ Cursos & Preparatórios AWS Skill Builder
 
 <p>
-  <a href="https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-portugus/V1ZR7QAGKS" target="_blank">
+  <a href="https://skillbuilder.aws" target="_blank">
     <img src="https://shields.io" alt="AWS Cloud Practitioner Essentials" />
   </a>
-  <a href="https://skillbuilder.aws/learn/N1GXANWHB1/inativao--31122026-official-practice-question-set-aws-certified-security--specialty-scsc03--portugus/971QGY51M9" target="_blank">
+  <a href="https://skillbuilder.aws" target="_blank">
     <img src="https://shields.io" alt="AWS Security Specialty Practice" />
   </a>
-  <a href="https://skillbuilder.aws/learn/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--portugus/PHFTZJJQK2" target="_blank">
+  <a href="https://skillbuilder.aws" target="_blank">
     <img src="https://shields.io" alt="AWS Cloud Practitioner Practice" />
   </a>
-  <a href="https://skillbuilder.aws/learn/4URFGY63KV/official-practice-question-set-aws-certified-ai-practitioner--aifc01--portugus/624QQHRXNV" target="_blank">
+  <a href="https://skillbuilder.aws" target="_blank">
     <img src="https://shields.io" alt="AWS AI Practitioner Practice" />
   </a>
 </p>
@@ -91,7 +89,7 @@ proximo_objetivo: "Certificação Microsoft Security (SC-900)"
   <a href="https://hackersdobem.org.br" target="_blank">
     <img src="https://shields.io" alt="Hackers do Bem" />
   </a>
-  <a href="https://blueteamlabs.online/public/user/30f14ac4388c5f631ebffa" target="_blank">
+  <a href="https://blueteamlabs.online" target="_blank">
     <img src="https://shields.io" alt="BlueTeamLabs Online" />
   </a>
 </p>
@@ -106,7 +104,7 @@ proximo_objetivo: "Certificação Microsoft Security (SC-900)"
 ### 🌐 Idiomas
 
 <p>
-  <a href="https://cert.efset.org/en/oU3AB8" target="_blank">
+  <a href="https://efset.org" target="_blank">
     <img src="https://shields.io" alt="EF SET English Certificate" />
   </a>
   <img src="https://shields.io" alt="Duolingo" />
@@ -171,9 +169,6 @@ Para sair da teoria, montei um laboratório próprio no **VirtualBox** (host **W
 
 ### 📂 Projetos em Construção *(Em breve)*
 * 📌 **`homelab-wazuh-soc`**: Documentação completa da arquitetura de rede isolada, configuração do servidor Ubuntu e integração com Wazuh.
-
-
-
 * 📌 **`detection-rules-mitre`**: Regras XML customizadas no Wazuh para detecção de varreduras (Nmap) e força bruta mapeadas no MITRE ATT&CK.
 * 📌 **`incident-response-playbooks`**: Guias práticos de triagem, contenção e remediação de ameaças alinhados à ISO 27001.
 * 📌 **`scripts-sec-automation`**: Scripts em Python e consultas SQL para automação de análise de logs e investigação.
