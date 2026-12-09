@@ -1,16 +1,135 @@
-## Hi there 👋
+<!-- Banner Animado Estilo Terminal -->
+<div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
-<!--
-**MarceloCastroTI/MarceloCastroTI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">⚡ Marcelo Castro — Conectando a resiliência industrial à defesa cibernética</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>Tecnólogo em Automação Industrial • Pós-Graduando MBA em Cibersegurança e Proteção de Dados</strong>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://linkedin.com/in/marcelocastroo" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="https://www.credly.com/badges/f3741168-3703-4dc0-90f0-1c4077b7711c/public_url" target="_blank">
+    <img src="https://shields.io" alt="Credly" />
+  </a>
+  <a href="https://tryhackme.com/p/marcelocastrosp2020" target="_blank">
+    <img src="https://shields.io" alt="TryHackMe" />
+  </a>
+  <a href="marcelospcastro@outlook.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+</p>
+
+---
+
+### 🔍 Como vim parar aqui?
+
+Minha base nasceu no chão de fábrica e em ambientes industriais, onde **disponibilidade, redundância e tolerância zero a falhas** são regras de sobrevivência operacional. Com o tempo, percebi que a mesma lógica de controle e proteção que mantém uma linha crítica rodando é exatamente o que sustenta uma infraestrutura de TI segura.
+
+Hoje, canalizo essa bagagem para a **Cibersegurança** com foco em **Blue Team, SOC e Segurança de Infraestrutura**. Acredito que, para defender um ambiente de verdade, é preciso entender como o ataque acontece sem abrir mão da governança. Por isso, uno monitoramento defensivo e simulações ofensivas controladas ao rigor de frameworks como **GRC, ISO 27001 e LGPD**.
+
+```yaml
+status_atual: "Em busca da primeira oportunidade em Blue Team / SOC / Infraestrutura"
+mentalidade: "Eterno aprendiz — Prevenir, Detectar, Responder e Evoluir"
+formacao:
+  - "MBA em Cibersegurança e Proteção de Dados (Em andamento)"
+  - "Tecnólogo em Automação Industrial (Concluído)"
+proximo_objetivo: "Certificação Microsoft Security (SC-900)"
+```
+
+---
+
+### 🏅 Trilhas, Certificações & Plataformas Práticas
+
+<p>
+  <a href="https://www.credly.com/badges/f3741168-3703-4dc0-90f0-1c4077b7711c/public_url" target="_blank">
+    <img src="https://shields.io" alt="Cisco Network Technician" />
+  </a>
+  <img src="https://shields.io" alt="Hackers do Bem" />
+  <img src="https://shields.io" alt="BlueTeamLabs" />
+</p>
+
+<!-- Card Dinâmico Oficial do TryHackMe -->
+<div align="left">
+  <a href="https://tryhackme.com/p/marcelocastrosp2020" target="_blank">
+    <img src="https://amazonaws.com" alt="TryHackMe Badge" />
+  </a>
+</div>
+
+---
+
+### 🧪 Meu Home Lab: Simulações Controladas (SOC & Red Team)
+
+Para sair da teoria, montei um laboratório próprio no **VirtualBox** (host **Windows 11 Pro**) onde simulo ataques reais para treinar detecção, análise e resposta em tempo real:
+
+```text
+[ Host Físico: Windows 11 Pro (Oracle VirtualBox) ]
+       │
+       ├──► Placa 1 (NAT): Acesso externo controlado
+       └──► Placa 2 (Rede Isolada / DHCP): Tráfego interno de ataque e defesa
+               │
+               ├──► 🔴 [Kali Linux - Red Team]: Reconhecimento, Nmap, Enumeração & Exploits
+               └──► 🔵 [Ubuntu Server - Alvo + Wazuh]: Captura de Logs, Porta 80 Web & Defesa
+```
+
+**O que eu pratico nesse ambiente:**
+* 🛡️ **SIEM / EDR:** Monitoramento contínuo via **Wazuh** (acesso web na porta 80), telemetria com **Sysmon**, correlação no **Splunk** e inspeção de pacotes no **Wireshark**.
+* 🔎 **Threat Hunting & Detecção:** Criação de regras customizadas para identificar anomalias antes que evoluam para incidentes.
+* 🗺️ **MITRE ATT&CK & Incident Response:** Mapeamento de TTPs (Táticas, Técnicas e Procedimentos) e execução de playbooks de contenção e remediação.
+
+---
+
+### 🧰 Arsenal Técnico (Stack & Competências)
+
+#### 🛡️ Defesa, Ataque & Redes
+![Wazuh](https://shields.io)
+![Splunk](https://shields.io)
+![Wireshark](https://shields.io)
+![Sysmon](https://shields.io)
+![Kali Linux](https://shields.io)
+![Red Team](https://shields.io)
+![MITRE ATT&CK](https://shields.io)
+![TCP/IP](https://shields.io)
+
+#### 💻 Linguagens, Banco de Dados & Frameworks
+![Python](https://shields.io)
+![Java](https://shields.io)
+![C++](https://shields.io)
+![JavaScript](https://shields.io)
+![SQL](https://shields.io)
+![Frameworks](https://shields.io)
+
+#### ☁️ Cloud, Sistemas & Virtualização
+![AWS](https://shields.io)
+![Linux](https://shields.io)
+![Ubuntu Server](https://shields.io)
+![Windows 11](https://shields.io)
+![VirtualBox](https://shields.io)
+
+#### ⚖️ Governança, Risco & Conformidade (GRC)
+![ISO 27001](https://shields.io)
+![LGPD](https://shields.io)
+![GRC](https://shields.io)
+
+---
+
+### 📂 Projetos em Construção *(Em breve)*
+* 📌 **`homelab-wazuh-soc`**: Documentação completa da arquitetura de rede isolada, configuração do servidor Ubuntu e integração com Wazuh.
+* 📌 **`detection-rules-mitre`**: Regras XML customizadas no Wazuh para detecção de varreduras (Nmap) e força bruta mapeadas no MITRE ATT&CK.
+* 📌 **`incident-response-playbooks`**: Guias práticos de triagem, contenção e remediação de ameaças alinhados à ISO 27001.
+* 📌 **`scripts-sec-automation`**: Scripts em Python e consultas SQL para automação de análise de logs e investigação.
+ 
+---
+ 
+<p align="center">
+  <strong>Construindo defesas hoje para garantir a continuidade do amanhã.</strong><br>
+  ---
+
+<p align="center">
+  <strong>Construindo defesas hoje para garantir a continuidade do amanhã.</strong><br>
+  <sub>Sinta-se à vontade para explorar os repositórios e trocar ideias! 🤘🏻</sub>
+</p>
