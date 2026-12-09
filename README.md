@@ -1,4 +1,4 @@
-<!-- Banner Animado Estilo Terminal -->
+readme_content = """<!-- Banner Animado Estilo Terminal -->
 <div align="center">
   <img src="https://demolab.com" alt="Typing SVG" />
 </div>
@@ -151,19 +151,40 @@ Para sair da teoria, montei um laboratório próprio no **VirtualBox** (host **W
 ![C++](https://shields.io)
 ![JavaScript](https://shields.io)
 ![SQL](https://shields.io)
-![Frameworks](https://shields.io)
+
+---
+
+### 🧰 Arsenal Técnico (Stack & Competências)
+
+#### 🛡️ Defesa, Ataque & Redes
+![Wazuh](URL_SHIELDS/Wazuh-005571?style=for-the-badge&logo=elasticstack&logoColor=white)
+![Splunk](URL_SHIELDS/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Wireshark](URL_SHIELDS/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Sysmon](URL_SHIELDS/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Kali Linux](URL_SHIELDS/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Red Team](URL_SHIELDS/Red_Team-B71C1C?style=for-the-badge&logo=metasploit&logoColor=white)
+![MITRE ATT&CK](URL_SHIELDS/MITRE_ATT%26CK-CC0000?style=for-the-badge&logo=target&logoColor=white)
+![TCP/IP](URL_SHIELDS/Redes_TCP%2FIP_&_Protocolos-0277BD?style=for-the-badge&logo=cisco&logoColor=white)
+
+#### 💻 Linguagens, Banco de Dados & Frameworks
+![Python](URL_SHIELDS/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](URL_SHIELDS/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](URL_SHIELDS/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](URL_SHIELDS/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](URL_SHIELDS/SQL_&_Bancos_de_Dados-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Frameworks](URL_SHIELDS/Frameworks-424242?style=for-the-badge&logo=codeigniter&logoColor=white)
 
 #### ☁️ Cloud, Sistemas & Virtualização
-![AWS](https://shields.io)
-![Linux](https://shields.io)
-![Ubuntu Server](https://shields.io)
-![Windows 11](https://shields.io)
-![VirtualBox](https://shields.io)
+![AWS](URL_SHIELDS/AWS_Cloud-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Linux](URL_SHIELDS/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu Server](URL_SHIELDS/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows 11](URL_SHIELDS/Windows_11_Pro-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
+![VirtualBox](URL_SHIELDS/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 
 #### ⚖️ Governança, Risco & Conformidade (GRC)
-![ISO 27001](https://shields.io)
-![LGPD](https://shields.io)
-![GRC](https://shields.io)
+![ISO 27001](URL_SHIELDS/ISO_27001-2E7D32?style=for-the-badge&logo=shield&logoColor=white)
+![LGPD](URL_SHIELDS/LGPD_Compliance-1565C0?style=for-the-badge&logo=adguard&logoColor=white)
+![GRC](URL_SHIELDS/GRC_&_Continuidade-37474F?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 ---
 
