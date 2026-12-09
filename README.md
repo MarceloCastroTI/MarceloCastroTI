@@ -1,6 +1,6 @@
-readme_content = """<!-- Banner Animado Estilo Terminal -->
+<!-- Banner Animado SVG -->
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="[BANNER_SVG]?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Da+Automa%C3%A7%C3%A3o+Industrial+%C3%A0+Ciberseguran%C3%A7a;Blue+Team+%7C+SOC+%7C+Threat+Hunting+%7C+Zabbix;Eterno+aprendiz%3A+quebrando+e+protegendo+labs" alt="Banner Animado" />
 </div>
 
 <h2 align="center">⚡ Marcelo Castro — Conectando a resiliência industrial à defesa cibernética</h2>
@@ -9,18 +9,19 @@ readme_content = """<!-- Banner Animado Estilo Terminal -->
   <strong>Tecnólogo em Automação Industrial • Pós-Graduando MBA em Cibersegurança e Proteção de Dados</strong>
 </p>
 
+<!-- Contatos e Perfis Principais -->
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
+  <a href="[LINK_LINKEDIN]" target="_blank">
+    <img src="[SHIELDS]/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://tryhackme.com" target="_blank">
-    <img src="https://shields.io" alt="TryHackMe" />
+  <a href="[LINK_THM]" target="_blank">
+    <img src="[SHIELDS]/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
   </a>
-  <a href="https://blueteamlabs.online" target="_blank">
-    <img src="https://shields.io" alt="BlueTeamLabs" />
+  <a href="[LINK_BTLO]" target="_blank">
+    <img src="[SHIELDS]/BlueTeamLabs-0052CC?style=for-the-badge&logo=hackthebox&logoColor=white" alt="BlueTeamLabs" />
   </a>
   <a href="mailto:marcelospcastro@outlook.com">
-    <img src="https://shields.io" alt="Email" />
+    <img src="[SHIELDS]/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -46,69 +47,61 @@ proximo_objetivo: "Certificação Microsoft Security (SC-900)"
 ### 🏅 Certificações Verificadas & Credenciais *(Clique para validar)*
 
 <p>
-  <a href="https://credly.com" target="_blank">
-    <img src="https://shields.io" alt="Network Technician Career Path" />
+  <a href="[LINK_CREDLY]/f3741168-3703-4dc0-90f0-1c4077b7711c/public_url" target="_blank">
+    <img src="[SHIELDS]/Cisco-Network_Technician_Career_Path-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Technician Career Path" />
   </a>
-  <a href="https://credly.com" target="_blank">
-    <img src="https://shields.io" alt="Networking Basics" />
+  <a href="[LINK_CREDLY]/7d591d06-0eff-4077-a81d-10f9f9f69a62/public_url" target="_blank">
+    <img src="[SHIELDS]/Cisco-Networking_Basics-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking Basics" />
   </a>
-  <a href="https://credly.com" target="_blank">
-    <img src="https://shields.io" alt="Introduction to Cybersecurity" />
+  <a href="[LINK_CREDLY]/af2e53b8-37b4-488c-929e-2cf65d7a704d/public_url" target="_blank">
+    <img src="[SHIELDS]/Cisco-Introduction_to_Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Introduction to Cybersecurity" />
   </a>
-  <a href="https://credly.com" target="_blank">
-    <img src="https://shields.io" alt="Cisco Learn-A-Thon 2026" />
+  <a href="[LINK_CREDLY]/94e7321a-68f5-4693-9bdd-03a305aed1ab/public_url" target="_blank">
+    <img src="[SHIELDS]/Cisco-Learn--A--Thon_2026-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Learn-A-Thon 2026" />
   </a>
-  <a href="https://credly.com" target="_blank">
-    <img src="https://shields.io" alt="Digital Safety and Security Awareness" />
+  <a href="[LINK_CREDLY]/ecec29ad-85fc-4f27-a884-028ca249d57b/public_url" target="_blank">
+    <img src="[SHIELDS]/Cisco-Digital_Safety_&_Security-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Digital Safety and Security Awareness" />
   </a>
-  <a href="https://redteamleaders.com" target="_blank">
-    <img src="https://shields.io" alt="Certified GRC Professional" />
+  <a href="[LINK_GRC]" target="_blank">
+    <img src="[SHIELDS]/Red_Team_Leaders-Certified_GRC_Professional_(CGRCP)-B71C1C?style=for-the-badge&logo=target&logoColor=white" alt="Certified GRC Professional" />
   </a>
 </p>
 
 ### ☁️ Cursos & Preparatórios AWS Skill Builder
 
 <p>
-  <a href="https://skillbuilder.aws" target="_blank">
-    <img src="https://shields.io" alt="AWS Cloud Practitioner Essentials" />
+  <a href="[LINK_AWS]/94T2BEN85A/aws-cloud-practitioner-essentials-portugus/V1ZR7QAGKS" target="_blank">
+    <img src="[SHIELDS]/AWS-Cloud_Practitioner_Essentials-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Cloud Practitioner Essentials" />
   </a>
-  <a href="https://skillbuilder.aws" target="_blank">
-    <img src="https://shields.io" alt="AWS Security Specialty Practice" />
+  <a href="[LINK_AWS]/N1GXANWHB1/inativao--31122026-official-practice-question-set-aws-certified-security--specialty-scsc03--portugus/971QGY51M9" target="_blank">
+    <img src="[SHIELDS]/AWS-Security_Specialty_Practice-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Security Specialty Practice" />
   </a>
-  <a href="https://skillbuilder.aws" target="_blank">
-    <img src="https://shields.io" alt="AWS Cloud Practitioner Practice" />
+  <a href="[LINK_AWS]/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--portugus/PHFTZJJQK2" target="_blank">
+    <img src="[SHIELDS]/AWS-Cloud_Practitioner_Practice-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Cloud Practitioner Practice" />
   </a>
-  <a href="https://skillbuilder.aws" target="_blank">
-    <img src="https://shields.io" alt="AWS AI Practitioner Practice" />
+  <a href="[LINK_AWS]/4URFGY63KV/official-practice-question-set-aws-certified-ai-practitioner--aifc01--portugus/624QQHRXNV" target="_blank">
+    <img src="[SHIELDS]/AWS-AI_Practitioner_Practice-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS AI Practitioner Practice" />
   </a>
 </p>
 
-### 🎯 Capacitações & Plataformas Práticas
+### 🎯 Capacitações, Plataformas Práticas & Idiomas
 
 <p>
-  <a href="https://hackersdobem.org.br" target="_blank">
-    <img src="https://shields.io" alt="Hackers do Bem" />
+  <a href="[LINK_HDB]" target="_blank">
+    <img src="[SHIELDS]/Hackers_do_Bem-Capacita%C3%A7%C3%A3o_Nacional-00A859?style=for-the-badge&logo=shield&logoColor=white" alt="Hackers do Bem" />
   </a>
-  <a href="https://blueteamlabs.online" target="_blank">
-    <img src="https://shields.io" alt="BlueTeamLabs Online" />
+  <a href="[LINK_EFSET]" target="_blank">
+    <img src="[SHIELDS]/EF_SET_English-B2_Upper_Intermediate_(Reading_C2)-004D40?style=for-the-badge&logo=googletranslate&logoColor=white" alt="EF SET English Certificate" />
   </a>
+  <img src="[SHIELDS]/Duolingo-Ingl%C3%AAs_(81)_&_Espanhol_(60)-58CC02?style=for-the-badge&logo=duolingo&logoColor=white" alt="Duolingo" />
 </p>
 
 <!-- Card Dinâmico Oficial do TryHackMe -->
 <div align="left">
-  <a href="https://tryhackme.com" target="_blank">
-    <img src="https://amazonaws.com" alt="TryHackMe Badge" />
+  <a href="[LINK_THM]" target="_blank">
+    <img src="[CARD_THM]" alt="TryHackMe Badge" />
   </a>
 </div>
-
-### 🌐 Idiomas
-
-<p>
-  <a href="https://efset.org" target="_blank">
-    <img src="https://shields.io" alt="EF SET English Certificate" />
-  </a>
-  <img src="https://shields.io" alt="Duolingo" />
-</p>
 
 ---
 
@@ -133,63 +126,33 @@ Para sair da teoria, montei um laboratório próprio no **VirtualBox** (host **W
 
 ---
 
-### 🧰 Arsenal Técnico (Stack & Competências)
+### 🧰 Arsenal Técnico (Ícones SVG & Stack)
 
-#### 🛡️ Defesa, Ataque & Redes
-![Wazuh](https://shields.io)
-![Splunk](https://shields.io)
-![Wireshark](https://shields.io)
-![Sysmon](https://shields.io)
-![Kali Linux](https://shields.io)
-![Red Team](https://shields.io)
-![MITRE ATT&CK](https://shields.io)
-![TCP/IP](https://shields.io)
+<!-- Ícones SVG das Linguagens, Sistemas e Cloud -->
+<p align="left">
+  <img src="[SKILL_ICONS]?i=py,java,cpp,js,mysql,postgres,aws,linux,ubuntu,windows,android" alt="Linguagens e Sistemas" />
+</p>
 
-#### 💻 Linguagens, Banco de Dados & Frameworks
-![Python](https://shields.io)
-![Java](https://shields.io)
-![C++](https://shields.io)
-![JavaScript](https://shields.io)
-![SQL](https://shields.io)
-
----
-
-### 🧰 Arsenal Técnico (Stack & Competências)
-
-#### 🛡️ Defesa, Ataque & Redes
-![Wazuh](URL_SHIELDS/Wazuh-005571?style=for-the-badge&logo=elasticstack&logoColor=white)
-![Splunk](URL_SHIELDS/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Wireshark](URL_SHIELDS/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Sysmon](URL_SHIELDS/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Kali Linux](URL_SHIELDS/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Red Team](URL_SHIELDS/Red_Team-B71C1C?style=for-the-badge&logo=metasploit&logoColor=white)
-![MITRE ATT&CK](URL_SHIELDS/MITRE_ATT%26CK-CC0000?style=for-the-badge&logo=target&logoColor=white)
-![TCP/IP](URL_SHIELDS/Redes_TCP%2FIP_&_Protocolos-0277BD?style=for-the-badge&logo=cisco&logoColor=white)
-
-#### 💻 Linguagens, Banco de Dados & Frameworks
-![Python](URL_SHIELDS/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](URL_SHIELDS/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](URL_SHIELDS/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](URL_SHIELDS/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](URL_SHIELDS/SQL_&_Bancos_de_Dados-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Frameworks](URL_SHIELDS/Frameworks-424242?style=for-the-badge&logo=codeigniter&logoColor=white)
-
-#### ☁️ Cloud, Sistemas & Virtualização
-![AWS](URL_SHIELDS/AWS_Cloud-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Linux](URL_SHIELDS/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu Server](URL_SHIELDS/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows 11](URL_SHIELDS/Windows_11_Pro-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
-![VirtualBox](URL_SHIELDS/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-
-#### ⚖️ Governança, Risco & Conformidade (GRC)
-![ISO 27001](URL_SHIELDS/ISO_27001-2E7D32?style=for-the-badge&logo=shield&logoColor=white)
-![LGPD](URL_SHIELDS/LGPD_Compliance-1565C0?style=for-the-badge&logo=adguard&logoColor=white)
-![GRC](URL_SHIELDS/GRC_&_Continuidade-37474F?style=for-the-badge&logo=checkmarx&logoColor=white)
+<!-- Badges de Ferramentas de Segurança, Monitoramento e GRC -->
+<p>
+  <img src="[SHIELDS]/Wazuh_SIEM%2FEDR-00A9E0?style=for-the-badge&logo=elasticstack&logoColor=white" alt="Wazuh" />
+  <img src="[SHIELDS]/Zabbix_Monitoring-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" />
+  <img src="[SHIELDS]/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk" />
+  <img src="[SHIELDS]/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="[SHIELDS]/Sysmon-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Sysmon" />
+  <img src="[SHIELDS]/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="[SHIELDS]/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="[SHIELDS]/MITRE_ATT%26CK-CC0000?style=for-the-badge&logo=target&logoColor=white" alt="MITRE ATT&CK" />
+  <img src="[SHIELDS]/ISO_27001-2E7D32?style=for-the-badge&logo=shield&logoColor=white" alt="ISO 27001" />
+  <img src="[SHIELDS]/LGPD_Compliance-1565C0?style=for-the-badge&logo=adguard&logoColor=white" alt="LGPD" />
+  <img src="[SHIELDS]/GRC-37474F?style=for-the-badge&logo=checkmarx&logoColor=white" alt="GRC" />
+</p>
 
 ---
 
 ### 📂 Projetos em Construção *(Em breve)*
 * 📌 **`homelab-wazuh-soc`**: Documentação completa da arquitetura de rede isolada, configuração do servidor Ubuntu e integração com Wazuh.
+* 📌 **`zabbix-mobile-monitoring`**: Implantação de monitoramento de infraestrutura com Zabbix Server integrado a aplicativo Android para alertas em tempo real e disponibilidade de ativos.
 * 📌 **`detection-rules-mitre`**: Regras XML customizadas no Wazuh para detecção de varreduras (Nmap) e força bruta mapeadas no MITRE ATT&CK.
 * 📌 **`incident-response-playbooks`**: Guias práticos de triagem, contenção e remediação de ameaças alinhados à ISO 27001.
 * 📌 **`scripts-sec-automation`**: Scripts em Python e consultas SQL para automação de análise de logs e investigação.
