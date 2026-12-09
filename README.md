@@ -13,11 +13,11 @@
   <a href="https://linkedin.com/in/marcelocastroo" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
-  <a href="https://www.credly.com/badges/f3741168-3703-4dc0-90f0-1c4077b7711c/public_url" target="_blank">
-    <img src="https://shields.io" alt="Credly" />
-  </a>
-  <a href="https://tryhackme.com/p/marcelocastrosp2020" target="_blank">
+  <a href="https://tryhackme.com/p/leuzitugigu?utm_campaign=social_share&utm_medium=social&utm_content=profile&utm_source=copy&cardVersion=dd703d55e329&share_date=2026-12-09&sharerId=6a9cb94a71056d9604570572" target="_blank">
     <img src="https://shields.io" alt="TryHackMe" />
+  </a>
+  <a href="https://blueteamlabs.online/public/user/30f14ac4388c5f631ebffa" target="_blank">
+    <img src="https://shields.io" alt="BlueTeamLabs" />
   </a>
   <a href="marcelospcastro@outlook.com">
     <img src="https://shields.io" alt="Email" />
@@ -43,22 +43,74 @@ proximo_objetivo: "Certificação Microsoft Security (SC-900)"
 
 ---
 
-### 🏅 Trilhas, Certificações & Plataformas Práticas
+### 🏅 Certificações Verificadas & ### 🏅 Certificações Verificadas & Credenciais *(Clique para validar)*
+
+
 
 <p>
-  <a href="https://www.credly.com/badges/f3741168-3703-4dc0-90f0-1c4077b7711c/public_url" target="_blank">
-    <img src="https://shields.io" alt="Cisco Network Technician" />
+  <a href="https://credly.com" target="_blank">
+    <img src="https://shields.io" alt="Network Technician Career Path" />
   </a>
-  <img src="https://shields.io" alt="Hackers do Bem" />
-  <img src="https://shields.io" alt="BlueTeamLabs" />
+  <a href="https://credly.com" target="_blank">
+    <img src="https://shields.io" alt="Networking Basics" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://shields.io" alt="Introduction to Cybersecurity" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://shields.io" alt="Cisco Learn-A-Thon 2026" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://shields.io" alt="Digital Safety and Security Awareness" />
+  </a>
+  <a href="https://redteamleaders.com" target="_blank">
+    <img src="https://shields.io" alt="Certified GRC Professional" />
+  </a>
+</p>
+
+### ☁️ Cursos & Preparatórios AWS Skill Builder
+
+<p>
+  <a href="https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-portugus/V1ZR7QAGKS" target="_blank">
+    <img src="https://shields.io" alt="AWS Cloud Practitioner Essentials" />
+  </a>
+  <a href="https://skillbuilder.aws/learn/N1GXANWHB1/inativao--31122026-official-practice-question-set-aws-certified-security--specialty-scsc03--portugus/971QGY51M9" target="_blank">
+    <img src="https://shields.io" alt="AWS Security Specialty Practice" />
+  </a>
+  <a href="https://skillbuilder.aws/learn/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--portugus/PHFTZJJQK2" target="_blank">
+    <img src="https://shields.io" alt="AWS Cloud Practitioner Practice" />
+  </a>
+  <a href="https://skillbuilder.aws/learn/4URFGY63KV/official-practice-question-set-aws-certified-ai-practitioner--aifc01--portugus/624QQHRXNV" target="_blank">
+    <img src="https://shields.io" alt="AWS AI Practitioner Practice" />
+  </a>
+</p>
+
+### 🎯 Capacitações & Plataformas Práticas
+
+<p>
+  <a href="https://hackersdobem.org.br" target="_blank">
+    <img src="https://shields.io" alt="Hackers do Bem" />
+  </a>
+  <a href="https://blueteamlabs.online/public/user/30f14ac4388c5f631ebffa" target="_blank">
+    <img src="https://shields.io" alt="BlueTeamLabs Online" />
+  </a>
 </p>
 
 <!-- Card Dinâmico Oficial do TryHackMe -->
 <div align="left">
-  <a href="https://tryhackme.com/p/marcelocastrosp2020" target="_blank">
+  <a href="https://tryhackme.com" target="_blank">
     <img src="https://amazonaws.com" alt="TryHackMe Badge" />
   </a>
 </div>
+
+### 🌐 Idiomas
+
+<p>
+  <a href="https://cert.efset.org/en/oU3AB8" target="_blank">
+    <img src="https://shields.io" alt="EF SET English Certificate" />
+  </a>
+  <img src="https://shields.io" alt="Duolingo" />
+</p>
 
 ---
 
@@ -119,17 +171,16 @@ Para sair da teoria, montei um laboratório próprio no **VirtualBox** (host **W
 
 ### 📂 Projetos em Construção *(Em breve)*
 * 📌 **`homelab-wazuh-soc`**: Documentação completa da arquitetura de rede isolada, configuração do servidor Ubuntu e integração com Wazuh.
+
+
+
 * 📌 **`detection-rules-mitre`**: Regras XML customizadas no Wazuh para detecção de varreduras (Nmap) e força bruta mapeadas no MITRE ATT&CK.
 * 📌 **`incident-response-playbooks`**: Guias práticos de triagem, contenção e remediação de ameaças alinhados à ISO 27001.
 * 📌 **`scripts-sec-automation`**: Scripts em Python e consultas SQL para automação de análise de logs e investigação.
- 
+
 ---
- 
-<p align="center">
-  <strong>Construindo defesas hoje para garantir a continuidade do amanhã.</strong><br>
-  ---
 
 <p align="center">
   <strong>Construindo defesas hoje para garantir a continuidade do amanhã.</strong><br>
-  <sub>Sinta-se à vontade para explorar os repositórios e trocar ideias! 🤘🏻</sub>
+  <sub>Sinta-se à vontade para explorar os repositórios, trocar ideias ou insights! 🤘🏻</sub>
 </p>
